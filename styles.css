@@ -2,14 +2,12 @@
   --accent: #4f46e5;
 }
 
-/* Reset */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Base */
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.6;
@@ -36,7 +34,6 @@ section {
   padding: 100px 0;
 }
 
-/* Header */
 .header {
   position: fixed;
   width: 100%;
@@ -71,7 +68,6 @@ section {
   color: var(--accent);
 }
 
-/* Hero */
 .hero {
   padding-top: 160px;
 }
@@ -92,7 +88,6 @@ section {
   margin-bottom: 30px;
 }
 
-/* Button */
 .btn {
   display: inline-block;
   padding: 12px 24px;
@@ -107,7 +102,6 @@ section {
   color: #fff;
 }
 
-/* Section Headings */
 #about h2,
 #skills h2,
 #projects h2,
@@ -115,7 +109,6 @@ section {
   margin-bottom: 30px;
 }
 
-/* Skills */
 .skills-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -132,7 +125,6 @@ section {
   line-height: 1.6;
 }
 
-/* Contact */
 #contact p {
   color: #555;
   margin-bottom: 30px;
@@ -153,7 +145,6 @@ section {
   color: var(--accent);
 }
 
-/* Footer */
 .footer {
   padding: 40px 0;
   text-align: center;
@@ -162,7 +153,6 @@ section {
   border-top: 1px solid #eee;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
 
   .header .container {
@@ -196,7 +186,6 @@ section {
   }
 }
 
-/* Projects */
 .project-card {
   border: 1px solid #eee;
   padding: 25px;
